@@ -1,0 +1,26 @@
+# Build directories
+/build/
+/cmake-build-*/
+/out/
+
+# CMake local configuration
+CMakeUserPresets.json
+compile_commands.json
+
+# Compiled binaries and libraries
+*.o
+*.a
+*.so
+*.dylib
+*.dSYM/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
+*.log
